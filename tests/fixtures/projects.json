@@ -1,0 +1,362 @@
+{
+  "owner": "heidrickla",
+  "name": "Lewis Heidrick",
+  "eyebrow": "Open source, built and run at home",
+  "headline": "Integrations, network tools and reverse engineering.",
+  "summary": "Eleven Home Assistant integrations, seven add-ons, virtual Cisco switches, browser RDP and firmware work, all public. Houston, TX.",
+  "featured": [
+    {
+      "name": "SSLReverseProxy",
+      "url": "https://github.com/heidrickla/SSLReverseProxy",
+      "desc": "Security-first reverse proxy control plane. A React dashboard backed by a hardened ASP.NET Core (.NET 10) API — start/stop control, proxy rules, ACME certificates, API-key/mTLS auth, deny-by-default RBAC, SSRF-validated upstreams, per-route IP allow/deny, config snapshots/rollback, and append-only audit.",
+      "tag": "C#",
+      "badges": [],
+      "image": {
+        "src": "img/sslreverseproxy-shot.png",
+        "alt": "Dashboard"
+      }
+    },
+    {
+      "name": "virtual-switches",
+      "url": "https://github.com/heidrickla/virtual-switches",
+      "desc": "Virtual Cisco Catalyst 9300, 9200 and 9400 switches with an IOS XE command line from Cisco's documentation",
+      "tag": "Rust",
+      "badges": [],
+      "image": {
+        "src": "img/virtual-switches-shot.png",
+        "alt": "The switch list"
+      }
+    },
+    {
+      "name": "web-access",
+      "url": "https://github.com/heidrickla/web-access",
+      "desc": "Browser-based RDP with the client in the browser and a proxy that does not decode the stream",
+      "tag": "HTML",
+      "badges": [],
+      "image": {
+        "src": "img/web-access-shot.png",
+        "alt": "web-access screenshot"
+      }
+    },
+    {
+      "name": "ha-cloudflared-connector",
+      "url": "https://github.com/heidrickla/ha-cloudflared-connector",
+      "desc": "Home Assistant add-on: connector for a Cloudflare Tunnel managed in the Zero Trust dashboard",
+      "tag": "Add-on",
+      "badges": [],
+      "image": {
+        "src": "img/ha-cloudflared-connector-shot.png",
+        "alt": "Overview"
+      }
+    }
+  ],
+  "home_assistant": [
+    {
+      "name": "ha-glkvm",
+      "url": "https://github.com/heidrickla/ha-glkvm",
+      "desc": "GL.iNet Comet KVM-over-IP units",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-glkvm-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-base-power",
+      "url": "https://github.com/heidrickla/ha-base-power",
+      "desc": "The Base Power home battery",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-base-power-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-tuxedo-touch",
+      "url": "https://github.com/heidrickla/ha-tuxedo-touch",
+      "desc": "The Honeywell Tuxedo Touch WIFI security controller (local API, no cloud)",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-tuxedo-touch-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-agent-harness-performance-tracker",
+      "url": "https://github.com/heidrickla/ha-agent-harness-performance-tracker",
+      "desc": "Records each run an AI coding agent reports, groups the runs by harness version, and tells you whether a harness change made the agent better or worse.",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-agent-harness-performance-tracker-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-att-router-reboot",
+      "url": "https://github.com/heidrickla/ha-att-router-reboot",
+      "desc": "Reboot an AT&T BGW-series gateway on demand or on a schedule, with uptime and broadband sensors",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-att-router-reboot-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-culligan-azure",
+      "url": "https://github.com/heidrickla/ha-culligan-azure",
+      "desc": "Culligan water softeners on the Azure IoT backend - the newer hardware the Ayla-based integration can't reach.",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-culligan-azure-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-envisalink-field-programmer",
+      "url": "https://github.com/heidrickla/ha-envisalink-field-programmer",
+      "desc": "Guided alarm panel field programming over an Envisalink bridge: zone types, timing, and function keys with safety-gated installer access.",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-envisalink-field-programmer-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-github-inbox",
+      "url": "https://github.com/heidrickla/ha-github-inbox",
+      "desc": "Open issues and pull requests across your GitHub repositories in a sidebar panel, pushed by webhook",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-github-inbox-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-power-fingerprint",
+      "url": "https://github.com/heidrickla/ha-power-fingerprint",
+      "desc": "Identifies what is running on a circuit from the shape of its load",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-power-fingerprint-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-sleepiq",
+      "url": "https://github.com/heidrickla/ha-sleepiq",
+      "desc": "SleepIQ integration with massage (vibration) support.",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-sleepiq-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-sslreverseproxy",
+      "url": "https://github.com/heidrickla/ha-sslreverseproxy",
+      "desc": "The SSLReverseProxy control plane: proxy state and traffic, upstream health, certificate expiry, Reload and Renew",
+      "tag": null,
+      "badges": [
+        "Integration",
+        "HACS"
+      ],
+      "image": {
+        "src": "img/ha-sslreverseproxy-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-agent-memory",
+      "url": "https://github.com/heidrickla/ha-agent-memory",
+      "desc": "Shared, bounded memory for coding agents over MCP; SQLite and FTS5, no paid model in the path",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-agent-memory-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-github-finds",
+      "url": "https://github.com/heidrickla/ha-github-finds",
+      "desc": "New GitHub projects for your Home Assistant setup, found daily and shown on one page",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-github-finds-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-glkvm-relay",
+      "url": "https://github.com/heidrickla/ha-glkvm-relay",
+      "desc": "Runs the self-hosted GLKVM Cloud relay and its TURN server",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-glkvm-relay-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-gmc-relay",
+      "url": "https://github.com/heidrickla/ha-gmc-relay",
+      "desc": "A GQ GMC Geiger counter's WiFi upload into Home Assistant, forwarded to gmcmap.com",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-gmc-relay-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-loops",
+      "url": "https://github.com/heidrickla/ha-loops",
+      "desc": "Nightly health checks of Home Assistant, and the automations people undo by hand",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-loops-icon.png",
+        "alt": ""
+      }
+    },
+    {
+      "name": "ha-start-page",
+      "url": "https://github.com/heidrickla/ha-start-page",
+      "desc": "Every home service on one page, with live status from Uptime Kuma",
+      "tag": null,
+      "badges": [
+        "Add-on"
+      ],
+      "image": {
+        "src": "img/ha-start-page-icon.png",
+        "alt": ""
+      }
+    }
+  ],
+  "more": [
+    {
+      "name": "glkvm-firmware",
+      "url": "https://github.com/heidrickla/glkvm-firmware",
+      "desc": "Modifying GL.iNet Comet (GL-RM10) KVMs: kvmd patches, firmware tooling, front-panel render",
+      "tag": "Firmware",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "tuxedo-touch-firmware",
+      "url": "https://github.com/heidrickla/tuxedo-touch-firmware",
+      "desc": "Reverse-engineered custom firmware for the Honeywell Tuxedo Touch (TUXW V5.3.21.0), with a reproducible build, verified patch set and a Rust replacement web server in progress",
+      "tag": "Firmware",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "iot-protocol-tools",
+      "url": "https://github.com/heidrickla/iot-protocol-tools",
+      "desc": "Dependency-light tools for reverse-engineering how an IoT device talks to its cloud: SNI capture that survives cert rejection, DNS observation, pcap parsing, API inventory.",
+      "tag": "Reverse engineering",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "x2plus1-research",
+      "url": "https://github.com/heidrickla/x2plus1-research",
+      "desc": "Instrumentation and notes for an attack on Landau's fourth problem (primes of the form x^2+1) via the Friedlander-Iwaniec asymptotic sieve over Z[i].",
+      "tag": "Research",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "CredVault",
+      "url": "https://github.com/heidrickla/CredVault",
+      "desc": "Local Windows tool: store test credentials in Windows Credential Manager and launch processes with them injected as environment variables - secrets never enter the AI context window",
+      "tag": "C#",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "crossword",
+      "url": "https://github.com/heidrickla/crossword",
+      "desc": "Photo-in, answers-out solver for 'find the COW' word-search puzzles: OpenCV glyph classification, grid reconstruction, 8-direction search, with a phone web UI",
+      "tag": "Python",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "heidrickla",
+      "url": "https://github.com/heidrickla/heidrickla",
+      "desc": "Profile README",
+      "tag": null,
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "heidrickla.github.io",
+      "url": "https://github.com/heidrickla/heidrickla.github.io",
+      "desc": "Project portfolio at heidrickla.github.io, rebuilt daily from public repositories",
+      "tag": "Rust",
+      "badges": [],
+      "image": null
+    },
+    {
+      "name": "mobile-browser",
+      "url": "https://github.com/heidrickla/mobile-browser",
+      "desc": "Android browser with per-site JavaScript policy and reader mode",
+      "tag": "Kotlin",
+      "badges": [],
+      "image": null
+    }
+  ],
+  "built": "2026-11-05 00:03"
+}

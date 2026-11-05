@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+.vite
+CLAUDE.md
+AGENTS.md
+CONTRIBUTING.md
+.cursorrules
+src/data/
+public/img/

@@ -1,0 +1,37 @@
+name: check
+
+# The forge's copy: lint and a build from the checked-in fixture. No deploy, and the build does not fetch projects.json.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    # the forge runner is shared; a hung run must not hold it
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        timeout-minutes: 5
+
+      # the runner image (catthehacker/ubuntu:act-24.04) ships Node 24
+      - name: node
+        run: node --version && npm --version
+
+      - name: install
+        timeout-minutes: 5
+        run: npm ci
+
+      - name: lint
+        run: npm run lint
+
+      - name: build
+        run: npm run build:local
