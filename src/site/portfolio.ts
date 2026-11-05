@@ -27,7 +27,10 @@ export interface Portfolio {
   built: string;
 }
 
-export const portfolio: Portfolio = data;
+// The profile README repository is a card on GitHub's own portfolio and noise here.
+const isProfile = (card: Card) => card.url === `https://github.com/${data.owner}/${data.owner}`;
+
+export const portfolio: Portfolio = { ...data, more: data.more.filter((card) => !isProfile(card)) };
 
 const allCards = [...portfolio.featured, ...portfolio.home_assistant, ...portfolio.more];
 
