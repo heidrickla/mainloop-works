@@ -13,7 +13,7 @@ Four Magic UI components, MIT licensed (`LICENSES/magicui.txt`), copied from ui-
 
 ## Changes to the copied files
 
-None. Every file above is byte-identical to its ui-gallery copy; the `@/lib/utils` import already matches this repository's layout. Colours and behaviour are set from the site's own code through props and wrappers:
+None. Every file above has the same content as its ui-gallery copy (`src/lib/utils.ts` is committed with LF line endings, as `.gitattributes` makes every text file here); the `@/lib/utils` import already matches this repository's layout. Colours and behaviour are set from the site's own code through props and wrappers:
 
 - Retro Grid: `lightLineColor` and `darkLineColor` amber, `opacity` 0.3. A wrapper in `src/site/App.tsx` masks it to fade out downwards, which also hides the component's own fade to black against the ink page. Under reduced motion the component draws one still frame by itself.
 - Number Ticker: `className` sets amber text (both the plain and `dark:` colour, since the component sets both), and `style` reserves the final value's width in `ch`. Under reduced motion `src/site/App.tsx` renders the final number in a plain span instead of the ticker.
