@@ -8,3 +8,4 @@ CONTRIBUTING.md
 .cursorrules
 src/data/
 public/img/
+settings.local.json
