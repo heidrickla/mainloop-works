@@ -4,7 +4,7 @@ name: check
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'queue/**']
   workflow_dispatch:
 
 permissions:
