@@ -1,8 +1,25 @@
 # mainloop.works
 
-The portfolio site at [mainloop.works](https://mainloop.works): Lewis Heidrick's public projects in the Mainloop "Amber Terminal" identity. It has featured projects with screenshots, the Home Assistant integrations and add-ons with their brand icons and badges, the other public projects, an about section and contact details. The site is dark only and static: one page, every asset served from the build, no analytics and no requests to other hosts.
+The portfolio site at [mainloop.works](https://mainloop.works), showing Lewis Heidrick's public projects in the Mainloop "Amber Terminal" identity. It has featured projects with screenshots, the Home Assistant integrations and add-ons with their brand icons and badges, the other public projects, an about section and contact details. The site is dark only and static: one page, every asset served from the build, no analytics and no requests to other hosts.
 
-It is Vite, React 19, TypeScript and Tailwind CSS v4, built to `dist/`.
+![The mainloop.works page at 1440 pixels wide](docs/screenshots/desktop.png)
+
+| | |
+|---|---|
+| Stack | Vite, React 19, TypeScript and Tailwind CSS v4, built to `dist/` |
+| Requires | Node.js 22 or later with npm (the Pages build uses 22) |
+| Documentation | this README and [src/components/README.md](src/components/README.md) |
+| License | [Magic UI components, MIT](LICENSES/magicui.txt) |
+| Contributing | the commands under Running it: `npm run lint` and `npm run build:local` must pass |
+
+## Quick start
+
+```
+npm ci
+npm run dev:local
+```
+
+Expected result: Vite prints a local address (`http://localhost:5173/`), and the page shows the hero, the stats row and the project cards from the fixture.
 
 ## Where the data comes from
 
